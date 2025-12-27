@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Оформление заказа | World-IT</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<section class="checkout">
+    <div class="container">
+        <h2>Оформление заказа</h2>
+
+        <!-- ===== Выбранные услуги ===== -->
+        <div class="checkout-card">
+            <h3>Выбранные услуги</h3>
+            <ul id="checkout-cart" class="cart-list"></ul>
+            <p class="total" id="checkout-total"></p>
+        </div>
+
+        <!-- ===== Контактные данные ===== -->
+        <div class="checkout-card">
+            <h3>Контактные данные</h3>
+            <form method="post" class="checkout-form">
+                <div class="form-grid">
+                    <input type="text" name="first_name" placeholder="Имя" required>
+                    <input type="text" name="last_name" placeholder="Фамилия" required>
+                </div>
+
+                <input type="text" name="phone" placeholder="Телефон" required>
+                <input type="text" name="telegram" placeholder="Telegram" required>
+                <input type="email" name="email" placeholder="Email" required>
+
+                <!-- Скрытое поле для передачи услуг на сервер -->
+                <input type="hidden" name="services" id="services">
+
+                <button type="submit" class="checkout-btn">Оформить заказ</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<script>
+    // Получаем корзину из localStorage
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    // Сохраняем услуги в скрытое поле для POST
+    document.getElementById("services").value = JSON.stringify(cart);
+
+    // Элементы для отображения корзины
+    const cartContainer = document.getElementById("checkout-cart");
+    const totalElement = document.getElementById("checkout-total");
+
+    // Рендерим корзину
+    let total = 0;
+    if(cart.length === 0){
+        cartContainer.innerHTML = '<li class="empty-cart">Корзина пуста</li>';
+    } else {
+        cart.forEach(item => {
+            total += item.price;
+            const li = document.createElement('li');
+            li.textContent = `${item.name} - ${item.price} грн`;
+            cartContainer.appendChild(li);
+        });
+    }
+
+    totalElement.innerText = `Итого: ${total} грн`;
+</script>
+
+</body>
+</html>

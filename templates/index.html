@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ARKONIX</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <h1 class="logo">ARKONIX</h1>
+        <nav class="nav">
+            <a href="{{ url_for('index') }}">Главная</a>
+            <a href="{{ url_for('services') }}">Услуги</a>
+            <a href="{{ url_for('team') }}">Команда</a>
+            <a href="{{ url_for('contacts') }}">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+<section class="welcome">
+    <div class="container welcome-container">
+        <h1 class="welcome-title">ARKONIX — создаём цифровые решения, которые приносят результат</h1>
+        <p class="welcome-subtitle">
+            Мы разрабатываем ботов, AI-системы, веб-приложения и сайты, которые автоматизируют бизнес, сокращают издержки и ускоряют рост.
+        </p>
+        <p class="welcome-tagline">
+            Не просто код — продуманные технологии под реальные задачи.
+        </p>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <div class="container">
+        <h2>О нас</h2>
+        <p>
+            ARKONIX — это независимая команда IT-разработчиков, создающая современные цифровые продукты для бизнеса, стартапов и частных клиентов. Мы объединяем технологии, креатив и инженерное мышление, чтобы превращать идеи в надёжные, масштабируемые и эффективные решения.
+        </p>
+        <p>
+            Мы убеждены, что качественный IT-продукт — это не просто код. Это продуманная архитектура, высокая производительность, безопасность и удобство для конечного пользователя. Именно поэтому каждый проект в ARKONIX проходит полный путь: от анализа идеи и проектирования до разработки, тестирования, запуска и дальнейшей поддержки.
+        </p>
+
+        <h3>Наша миссия</h3>
+        <p>
+            Наша миссия — создавать технологии, которые упрощают жизнь, автоматизируют процессы и помогают клиентам развиваться быстрее. Мы стремимся разрабатывать продукты, которые выглядят современно, работают стабильно и легко масштабируются под будущие задачи.
+        </p>
+        <p>
+            ARKONIX ориентирован на долгосрочное сотрудничество. Мы не просто выполняем заказы — мы погружаемся в проект, думаем как часть команды клиента и предлагаем оптимальные, а не шаблонные решения.
+        </p>
+
+        <h3>Чем мы занимаемся</h3>
+        <ul>
+            <li>Разработка веб-сайтов и веб-приложений любой сложности</li>
+            <li>Backend-разработка и проектирование серверной логики</li>
+            <li>Frontend-разработка с современным и адаптивным интерфейсом</li>
+            <li>Создание Telegram-ботов и систем автоматизации</li>
+            <li>Интеграция баз данных и API</li>
+            <li>Разработка интеллектуальных и AI-ориентированных решений</li>
+            <li>Поддержка, оптимизация и развитие существующих проектов</li>
+        </ul>
+
+        <h3>Технологии</h3>
+        <p>
+            В своей работе мы используем современные и проверенные технологии: Python, Flask, Django, JavaScript, HTML, CSS, Java, Rust, а также базы данных и серверные решения.
+        </p>
+
+        <h3>Подход к работе</h3>
+        <p>
+            Каждый проект начинается с детального анализа задачи. Мы изучаем цели, аудиторию и требования, после чего предлагаем оптимальную архитектуру и поэтапный план реализации.
+        </p>
+
+        <h3>Почему ARKONIX</h3>
+        <ul>
+            <li>Индивидуальный подход к каждому проекту</li>
+            <li>Современный технологический стек</li>
+            <li>Чистый и понятный код</li>
+            <li>Ответственность за результат</li>
+            <li>Ориентация на долгосрочное сотрудничество</li>
+            <li>Постоянное развитие и рост команды</li>
+        </ul>
+
+        <h3>Наше видение</h3>
+        <p>
+            ARKONIX — это проект, который постоянно развивается. Мы осваиваем новые технологии, расширяем команду и берёмся за всё более сложные задачи. Наша цель — создавать продукты, которые действительно влияют на цифровое пространство.
+        </p>
+        <p>
+            Если вы ищете команду, которая думает на шаг вперёд, ценит качество и умеет работать с технологиями — ARKONIX готов стать вашим технологическим партнёром.
+        </p>
+    </div>
+</section>
+
+
+
+
+
+<section class="achievements">
+    <div class="container">
+        <h2>Наши достижения</h2>
+        <div class="achievements-grid">
+            <div class="achievement-card">
+                <img src="{{ url_for('static', filename='images/222.jpg') }}" alt="Боты">
+                <h3>150 ботов</h3>
+                <p>Создано автоматизированных Telegram-ботов для бизнеса и развлечений.</p>
+            </div>
+            <div class="achievement-card">
+                <img src="{{ url_for('static', filename='images/333.png') }}" alt="ИИ">
+                <h3>75 ИИ решений</h3>
+                <p>Разработаны интеллектуальные системы и AI-решения под заказ.</p>
+            </div>
+            <div class="achievement-card">
+                <img src="{{ url_for('static', filename='images/444.jpg') }}" alt="Приложения">
+                <h3>120 приложений</h3>
+                <p>Мобильные и веб-приложения для клиентов различных сфер.</p>
+            </div>
+            <div class="achievement-card">
+                <img src="{{ url_for('static', filename='images/555.jpg') }}" alt="Веб-сайты">
+                <h3>200 веб-сайтов</h3>
+                <p>Создание и поддержка сайтов и интернет-магазинов.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="reviews">
+    <div class="container">
+        <h2>Отзывы клиентов</h2>
+
+        {% if reviews %}
+            {% for r in reviews %}
+                <div class="review-card">
+                    <h4>{{ r[0] }} {{ r[1] }}</h4>
+                    <div class="stars">
+                        {% for i in range(r[2]) %}⭐{% endfor %}
+                    </div>
+                    <p>{{ r[3] }}</p>
+                    <span class="date">{{ r[4] }}</span>
+                </div>
+            {% endfor %}
+        {% else %}
+            <p>Пока отзывов нет.</p>
+        {% endif %}
+    </div>
+</section>
+
+<section class="add-review">
+    <div class="container">
+        <h2>Оставить отзыв</h2>
+
+        <form method="post" action="{{ url_for('add_review') }}">
+            <input type="text" name="first_name" placeholder="Имя" required>
+            <input type="text" name="last_name" placeholder="Фамилия" required>
+
+            <select name="rating" required>
+                <option value="">Оценка</option>
+                <option value="5">⭐⭐⭐⭐⭐</option>
+                <option value="4">⭐⭐⭐⭐</option>
+                <option value="3">⭐⭐⭐</option>
+                <option value="2">⭐⭐</option>
+                <option value="1">⭐</option>
+            </select>
+
+            <textarea name="comment" placeholder="Ваш отзыв" required></textarea>
+            <button type="submit">Отправить отзыв</button>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-container">
+        <div class="footer-section">
+            <h4>Контакты</h4>
+            <p>Телефон: +38 095 713 66 14</p>
+            <p>Email: itw23265@gmail.com</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Условия использования</h4>
+            <a href="{{ url_for('terms') }}">Политика и правила</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Социальные сети</h4>
+            <a href="https://youtube.com/@world-it-t5d?si=ZARKMUZiMabFszQE">YouTube</a><br>
+            <a href="https://discord.gg/uKzRMmshnp">Discord</a><br>
+            <a href="#">TikTok</a><br>
+            <a href="https://t.me/worldit23">Telegram</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        &copy; 2025 ARKONIX. Все права защищены.
+    </div>
+</footer>
+
+</body>
+</html>

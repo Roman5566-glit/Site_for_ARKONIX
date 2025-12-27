@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel | ARKONIX</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <h1 class="logo">ARKONIX | Admin</h1>
+        <nav class="nav">
+            <a href="{{ url_for('index') }}">На сайт</a>
+            <a href="{{ url_for('admin_logout') }}">Выйти</a>
+        </nav>
+    </div>
+</header>
+
+<section class="reviews">
+    <div class="container">
+        <h2>Отзывы</h2>
+
+        {% for r in reviews %}
+            <div class="review-card">
+                <h4>{{ r[1] }} {{ r[2] }}</h4>
+                <div class="stars">
+                    {% for i in range(r[3]) %}⭐{% endfor %}
+                </div>
+                <p>{{ r[4] }}</p>
+                <span class="date">{{ r[5] }}</span>
+
+                <a href="{{ url_for('delete_review', review_id=r[0]) }}"
+                   style="color:red; display:inline-block; margin-top:10px;">
+                    🗑 Удалить
+                </a>
+            </div>
+        {% endfor %}
+    </div>
+</section>
+
+</body>
+</html>

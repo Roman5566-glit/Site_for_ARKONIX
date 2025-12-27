@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Услуги | World-IT</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+    <div class="container">
+        <h1 class="logo">ARKONIX</h1>
+        <nav class="nav">
+            <a href="{{ url_for('index') }}">Главная</a>
+            <a href="{{ url_for('services') }}">Услуги</a>
+            <a href="{{ url_for('team') }}">Команда</a>
+            <a href="{{ url_for('contacts') }}">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+<!-- ===== SERVICES ===== -->
+<section class="services">
+    <div class="container services-grid">
+
+<div class="service-card">
+            <h3>🖥 Разработка сайтов</h3>
+
+            <p class="subtitle">
+                Лендинги · Корпоративные сайты · Интернет-магазины
+            </p>
+
+            <p>
+                Мы создаём современные сайты, которые приводят клиентов,
+                а не просто «красиво выглядят».
+            </p>
+
+            <ul class="service-list">
+                <li>Индивидуальный дизайн под ваш бренд</li>
+                <li>Адаптация под телефоны и планшеты</li>
+                <li>Высокая скорость загрузки</li>
+                <li>Формы заявок и обратной связи</li>
+                <li>Базовая SEO-оптимизация</li>
+            </ul>
+
+            <p class="price">💰 от 130 $</p>
+            <p class="time">⏱ Срок: 3–7 дней</p>
+
+            <div class="service-buttons">
+                <button onclick="openModal()">Обсудить проект</button>
+                <button onclick="addToCart('Разработка сайтов', 130)">
+                    В корзину
+                </button>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <h3>🌐 Веб-приложения</h3>
+
+            <p class="subtitle">
+                CRM · Личные кабинеты · Админ-панели
+            </p>
+
+            <p>
+                Разрабатываем надёжные веб-системы для бизнеса и стартапов,
+                которые автоматизируют процессы и масштабируются.
+            </p>
+
+            <ul class="service-list">
+                <li>Backend на Flask / Django</li>
+                <li>Авторизация и роли пользователей</li>
+                <li>База данных</li>
+                <li>Удобная админ-панель</li>
+                <li>Защита и безопасность данных</li>
+            </ul>
+
+            <p class="price">💰 от 200 $</p>
+            <p class="time">⏱ Срок: 7–14 дней</p>
+
+            <div class="service-buttons">
+                <button onclick="openModal()">Обсудить проект</button>
+                <button onclick="addToCart('Веб-приложения', 200)">
+                    В корзину
+                </button>
+            </div>
+        </div>
+        
+        <div class="service-card">
+            <h3>🤖 Боты</h3>
+        
+            <p class="subtitle">
+                Telegram · Discord · WhatsApp
+            </p>
+        
+            <p>
+                Автоматизируем общение с клиентами и внутренние процессы
+                вашего бизнеса с помощью умных ботов.
+            </p>
+        
+            <ul class="service-list">
+                <li>Приём заявок и заказов</li>
+                <li>Автоответы и сценарии общения</li>
+                <li>Уведомления и напоминания</li>
+                <li>Интеграция с сайтом или CRM</li>
+            </ul>
+        
+            <p class="price">💰 от 100 $</p>
+            <p class="time">⏱ Срок: 2–5 дней</p>
+        
+            <div class="service-buttons">
+                <button onclick="openModal()">Обсудить проект</button>
+                <button onclick="addToCart('Боты', 100)">
+                    В корзину
+                </button>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <h3>🧠 AI и автоматизация</h3>
+        
+            <p class="subtitle">
+                AI-ассистенты · Парсинг · Автоматизация бизнеса
+            </p>
+        
+            <p>
+                Внедряем искусственный интеллект и автоматизацию,
+                которые экономят время, снижают расходы и повышают эффективность.
+            </p>
+        
+            <ul class="service-list">
+                <li>AI-ассистенты на базе ChatGPT</li>
+                <li>Автоматизация рутинных задач</li>
+                <li>Сбор, обработка и анализ данных</li>
+                <li>Кастомные решения под ваш бизнес</li>
+            </ul>
+        
+            <p class="price">💰 от 300 $</p>
+            <p class="time">⏱ Срок: индивидуально</p>
+        
+            <div class="service-buttons">
+                <button onclick="openModal()">Обсудить проект</button>
+                <button onclick="addToCart('AI и автоматизация', 300)">
+                    В корзину
+                </button>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+<!-- ===== CART ICON ===== -->
+<div class="cart" onclick="toggleCart()">
+    🛒 <span id="cart-count">0</span>
+</div>
+
+<!-- ===== CART MENU ===== -->
+<div id="cart-menu" class="checkout">
+    <h3>Корзина</h3>
+
+    <ul id="cart-items" class="cart-list"></ul>
+
+    <p class="total" id="cart-total">Итого: 0 грн</p>
+
+    <button class="checkout-btn" onclick="goToCheckout()">
+        Оформить заказ
+    </button>
+</div>
+
+<script src="{{ url_for('static', filename='js/cart.js') }}"></script>
+
+<script>
+function goToCheckout() {
+    if (!localStorage.getItem("cart") || JSON.parse(localStorage.getItem("cart")).length === 0) {
+        alert("Корзина пуста");
+        return;
+    }
+    window.location.href = "/checkout";
+}
+</script>
+
+<footer class="footer">
+    <div class="container footer-container">
+        <div class="footer-section">
+            <h4>Контакты</h4>
+            <p>Телефон: +38 095 713 66 14</p>
+            <p>Email: itw23265@gmail.com</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Условия использования</h4>
+            <a href="{{ url_for('terms') }}">Политика и правила</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Социальные сети</h4>
+            <a href="https://youtube.com/@world-it-t5d?si=ZARKMUZiMabFszQE">YouTube</a><br>
+            <a href="https://discord.gg/uKzRMmshnp">Discord</a><br>
+            <a href="#">TikTok</a><br>
+            <a href="https://t.me/worldit23">Telegram</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        &copy; 2025 ARKONIX. Все права защищены.
+    </div>
+</footer>
+
+</body>
+</html>

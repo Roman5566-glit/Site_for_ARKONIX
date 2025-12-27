@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Команда | World-IT</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+    <div class="container">
+        <h1 class="logo">World-IT</h1>
+        <nav class="nav">
+            <a href="{{ url_for('index') }}">Главная</a>
+            <a href="{{ url_for('services') }}">Услуги</a>
+            <a href="{{ url_for('team') }}">Команда</a>
+            <a href="{{ url_for('contacts') }}">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+<!-- ===== TEAM SECTION ===== -->
+<main class="team-section">
+
+    <h2 class="team-title">Наша команда</h2>
+
+    <div class="team-grid">
+
+        <!-- ===== CARD: Roman ===== -->
+        <div class="team-card">
+            <div class="avatar">
+                <img src="{{ url_for('static', filename='img/1.jpg') }}" alt="Roman">
+            </div>
+
+            <h3 class="name">Роман Литвицкий</h3>
+            <p class="role">Основатель проекта World-IT</p>
+
+            <div class="contacts">
+                <p>
+                    <strong>Telegram:</strong>
+                    <a href="https://t.me/DraveFafner" target="_blank">@DraveFafner</a>
+                </p>
+                <p>
+                    <strong>Discord:</strong>
+                    <a href="https://discord.com/users/1340042617433362444" target="_blank">@roman_python</a>
+                    </a>
+                </p>
+            </div>
+
+            <div class="skills">
+                <span>Software-engineer</span>
+                <span>Backend-Developer</span>
+                <span>Frontend-Developer</span>
+                <span>Python</span>
+                <span>SQL</span>
+                <span>Java</span>
+                <span>Rust</span>
+            </div>
+        </div>
+
+        <!-- ===== CARD: Fedor ===== -->
+        <div class="team-card">
+            <div class="avatar">
+                <img src="{{ url_for('static', filename='img/2.png') }}" alt="Fedor">
+            </div>
+
+            <h3 class="name">Фёдор Могилевский</h3>
+            <p class="role">Куратор проекта</p>
+            <div class="contacts">
+                <p>
+                    <strong>Telegram:</strong>
+                    <a href="" target="_blank"></a>
+                </p>
+                <p>
+                    <strong>Discord:</strong>
+                    <a href="" target="_blank"></a>
+                </p>
+            </div>
+            <div class="skills">
+                <span>Менеджер</span>
+                <span>Frontend-Devepoler</span>
+            </div>
+        </div>
+
+        <!-- ===== CARD: Radion ===== -->
+        <div class="team-card">
+            <div class="avatar">
+                <img src="{{ url_for('static', filename='img/2.png') }}" alt="Radion">
+            </div>
+
+            <h3 class="name">Радион Пилипенко</h3>
+            <p class="role">Лучший разработчик проекта</p>
+
+            <div class="contacts">
+                <p>
+                    <strong>Telegram:</strong>
+                    <a href="https://t.me/GENERAL754" target="_blank">@GENERAL754</a>
+                </p>
+                <p>
+                    <strong>Discord:</strong>
+                    <a href="https://discord.com/users/1241254335229464656" target="_blank">@dark_seer0978_73176</a>
+                    </a>
+                </p>
+            </div>
+
+            <div class="skills">
+                <span>Backend-Developer</span>
+                <span>Frontend-Developer</span>
+                <span>Python</span>
+                <span>SQL</span>
+            </div>
+        </div>
+
+        <!-- ===== CARD: Zahar ===== -->
+        <div class="team-card">
+            <div class="avatar">
+                <img src="{{ url_for('static', filename='img/2.png') }}" alt="Zahar">
+            </div>
+
+            <h3 class="name">Захар Довжанский</h3>
+            <p class="role">Лучший разработчик проекта 2025/2026</p>
+
+            <div class="contacts">
+                <p>
+                    <strong>Telegram:</strong>
+                    <a href="https://t.me/wrrdxts" target="_blank">@wrrdxts</a>
+                </p>
+                <p>
+                    <strong>Discord:</strong>
+                    <a href="https://discord.com/users/1014278298521571328" target="_blank">@zacocaca</a>
+                    </a>
+                </p>
+            </div>
+
+            <div class="skills">
+                <span>Backend-Developer</span>
+                <span>Java</span>
+                <span>SQL</span>
+                <span>Python</span>
+                <span>Django</span>
+            </div>
+        </div>
+
+        <!-- ===== CARD: Stas ===== -->
+        <div class="team-card">
+            <div class="avatar">
+                <img src="{{ url_for('static', filename='img/2.png') }}" alt="Stas">
+            </div>
+
+            <h3 class="name">Стас</h3>
+            <p class="role">Лучший Frontend-Devepoler</p>
+
+            <div class="contacts">
+                <p>
+                    <strong>Telegram:</strong>
+                    <a href="https://t.me/" target="_blank"></a>
+                </p>
+                <p>
+                    <strong>Discord:</strong>
+                    <a href="" target="_blank"></a>
+                    </a>
+                </p>
+            </div>
+
+            <div class="skills">
+                <span>Backend-Developer</span>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="container footer-container">
+        <div class="footer-section">
+            <h4>Контакты</h4>
+            <p>Телефон: +38 095 713 66 14</p>
+            <p>Email: itw23265@gmail.com</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Условия использования</h4>
+            <a href="{{ url_for('terms') }}">Политика и правила</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Социальные сети</h4>
+            <a href="https://youtube.com/@world-it-t5d?si=ZARKMUZiMabFszQE">YouTube</a><br>
+            <a href="https://discord.gg/uKzRMmshnp">Discord</a><br>
+            <a href="#">TikTok</a><br>
+            <a href="https://t.me/worldit23">Telegram</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        &copy; 2025 ARKONIX. Все права защищены.
+    </div>
+</footer>
+
+</body>
+</html>

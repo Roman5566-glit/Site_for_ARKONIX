@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты | World-IT</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <h1 class="logo">World-IT</h1>
+        <nav class="nav">
+            <a href="{{ url_for('index') }}">Главная</a>
+            <a href="{{ url_for('services') }}">Услуги</a>
+            <a href="{{ url_for('team') }}">Команда</a>
+            <a href="{{ url_for('contacts') }}">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+<section class="contacts">
+    <div class="container">
+        <p>Связь через Telegram</p>
+        <a class="btn" href="https://t.me/DraveFafner">Написать</a>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-container">
+        <div class="footer-section">
+            <h4>Контакты</h4>
+            <p>Телефон: +38 095 713 66 14</p>
+            <p>Email: itw23265@gmail.com</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Условия использования</h4>
+            <a href="{{ url_for('terms') }}">Политика и правила</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Социальные сети</h4>
+            <a href="https://youtube.com/@world-it-t5d?si=ZARKMUZiMabFszQE">YouTube</a><br>
+            <a href="https://discord.gg/uKzRMmshnp">Discord</a><br>
+            <a href="#">TikTok</a><br>
+            <a href="https://t.me/worldit23">Telegram</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        &copy; 2025 ARKONIX. Все права защищены.
+    </div>
+</footer>
+
+</body>
+</html>

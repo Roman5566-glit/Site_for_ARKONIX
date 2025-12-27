@@ -1,0 +1,637 @@
+/* ===== Base ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: #e0e0e0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ===== Header ===== */
+.header {
+    background: #121212;
+    padding: 20px 0;
+}
+
+.logo {
+    color: #fff;
+    margin: 0;
+}
+
+.nav a {
+    color: #b0b0b0;
+    margin-left: 15px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav a:hover {
+    color: #ffffff;
+}
+
+/* ===== Hero ===== */
+.hero {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 850px;
+    margin: 0 auto 20px;
+    line-height: 1.6;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    display: inline-block;
+    background: #2b2b2b;
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background: #3a3a3a;
+}
+
+/* ===== Services & Team grid ===== */
+.services {
+    padding: 80px 0;
+}
+
+.services-grid,
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.service-card,
+.team-card {
+    background: #1b1b1b;
+    padding: 25px;
+    border-radius: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-card:hover,
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.service-card h3 {
+    margin-top: 0;
+    color: #ffffff;
+}
+
+.service-card p {
+    color: #bdbdbd;
+    line-height: 1.5;
+}
+
+/* ===== Service Button ===== */
+.service-card button {
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: #2563eb;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.service-card button:hover {
+    background: #1d4ed8;
+}
+
+/* ===== Cart ===== */
+.cart {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #1b1b1b;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(0,0,0,0.6);
+    z-index: 1000;
+    font-size: 15px;
+}
+
+.cart span {
+    margin-left: 6px;
+    font-weight: bold;
+}
+
+/* ===== Forms ===== */
+form {
+    max-width: 460px;
+    margin: 100px auto;
+    background: #1b1b1b;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+form input {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    background: #2a2a2a;
+    color: white;
+    font-size: 14px;
+}
+
+form input::placeholder {
+    color: #9ca3af;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #22c55e;
+    border: none;
+    color: #0f0f0f;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+form button:hover {
+    background: #16a34a;
+}
+
+/* ===== Checkout Page ===== */
+.checkout {
+    min-height: 100vh;
+    padding: 80px 0;
+}
+
+.checkout h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #ffffff;
+}
+
+.checkout-card {
+    background: #151515;
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+}
+
+.checkout-card h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    border-bottom: 1px solid #2a2a2a;
+    padding-bottom: 10px;
+}
+
+/* список услуг */
+.cart-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 25px;
+}
+
+.cart-list li {
+    background: #1e1e1e;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* итог */
+.total {
+    font-size: 18px;
+    margin: 20px 0 30px;
+    text-align: right;
+}
+
+/* кнопка */
+.checkout-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #1e88e5, #1565c0);
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.checkout-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(30, 136, 229, 0.4);
+}
+
+/* если корзина пустая */
+.empty-cart {
+    text-align: center;
+    color: #aaa;
+    padding: 40px 0;
+}
+
+/* ===== Success Page ===== */
+.success {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+    background: #0f0f0f;
+    color: #e0e0e0;
+    font-family: Arial, sans-serif;
+}
+
+.success h2 {
+    color: #22c55e;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.success p {
+    color: #bdbdbd;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.success button {
+    padding: 12px 25px;
+    background: #2563eb;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.success button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* ===== Team Section ===== */
+.team-section {
+    padding: 80px 0;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.team-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    color: #ffffff;
+}
+
+/* Grid */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Card */
+.team-card {
+    background: #1b1b1b;
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(0,0,0,0.6);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.8);
+}
+
+/* Avatar */
+.avatar {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    border: 3px solid #22c55e;
+    overflow: hidden;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Name & Role */
+.name {
+    margin: 10px 0 5px;
+    font-size: 22px;
+    color: #ffffff;
+}
+
+.role {
+    font-size: 15px;
+    color: #9ca3af;
+    margin-bottom: 20px;
+}
+
+/* Contacts */
+.contacts p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+.contacts a {
+    color: #22c55e;
+    text-decoration: none;
+}
+
+.contacts a:hover {
+    text-decoration: underline;
+}
+
+/* Skills */
+.skills {
+    margin-top: 20px;
+}
+
+.skills span {
+    display: inline-block;
+    margin: 5px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid #22c55e;
+    font-size: 13px;
+    color: #22c55e;
+}
+
+/* ===== Reviews Section ===== */
+.reviews {
+    padding: 80px 0;
+}
+
+.reviews h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    color: #ffffff;
+}
+
+.review-card {
+    background: #1b1b1b;
+    padding: 25px 30px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.review-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.8);
+}
+
+.review-card h4 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.review-card p {
+    margin: 15px 0;
+    color: #bdbdbd;
+    line-height: 1.6;
+}
+
+.review-card .date {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.stars {
+    font-size: 18px;
+    color: #facc15;
+}
+
+.add-review {
+    padding: 80px 0 100px;
+}
+
+.add-review h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 30px;
+    color: #ffffff;
+}
+
+.add-review select,
+.add-review textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    background: #2a2a2a;
+    color: white;
+    font-size: 14px;
+}
+
+/* ===== Achievements Section ===== */
+.achievements {
+    padding: 80px 0;
+}
+
+.achievements h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    color: #ffffff;
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.achievement-card {
+    background: #1b1b1b;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.achievement-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.8);
+}
+
+.achievement-card img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+}
+
+.achievement-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.achievement-card p {
+    font-size: 14px;
+    color: #bdbdbd;
+    line-height: 1.5;
+}
+
+/* ===== Footer ===== */
+footer {
+    background: #121212;
+    padding: 40px 0;
+    text-align: center;
+    color: #bdbdbd;
+    font-size: 14px;
+    border-top: 1px solid #2a2a2a;
+}
+
+footer a {
+    color: #22c55e;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .nav {
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .nav a {
+        display: inline-block;
+        margin: 5px 10px;
+    }
+}
+
+/* ===== Welcome Section ===== */
+.welcome {
+    padding: 100px 20px 80px;
+    text-align: center;
+    background: #121212;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.welcome-title {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+    line-height: 1.3;
+}
+
+.welcome-subtitle {
+    font-size: 1.25rem;
+    color: #bdbdbd;
+    max-width: 850px;
+    margin: 0 auto 15px;
+    line-height: 1.6;
+}
+
+.welcome-tagline {
+    font-size: 1.1rem;
+    color: #22c55e;
+    font-weight: bold;
+}
+
+/* ===== About Section ===== */
+.about h2 {
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+.about h3 {
+    font-size: 1.6rem;
+    margin-top: 20px;
+    color: #ffffff;
+}
+
+.about p {
+    font-size: 1rem;
+    color: #bdbdbd;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.about ul {
+    margin: 10px 0 20px 20px;
+    padding: 0;
+}
+
+.about ul li {
+    margin-bottom: 10px;
+    font-size: 1rem;
+    color: #bdbdbd;
+}
+
+/* ===== Responsive adjustments ===== */
+@media (max-width: 768px) {
+    .welcome-title {
+        font-size: 2rem;
+    }
+    .welcome-subtitle {
+        font-size: 1rem;
+    }
+    .welcome-tagline {
+        font-size: 0.95rem;
+    }
+}
+
